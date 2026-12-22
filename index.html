@@ -56,8 +56,17 @@
 
   <!-- ヒーローセクション -->
   <section class="relative bg-grid overflow-hidden border-b border-slate-800/80">
-    <div class="max-w-5xl mx-auto px-4 py-14 sm:py-20 grid md:grid-cols-12 gap-10 items-center">
+    <div class="max-w-5xl mx-auto px-4 py-10 sm:py-16 grid md:grid-cols-12 gap-10 items-center">
       <div class="md:col-span-7 space-y-6">
+        <!-- 赤丸枠内の告知バー -->
+        <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-900/95 border border-amber-500/40 text-xs sm:text-sm shadow-lg">
+          <span class="px-2 py-0.5 rounded bg-amber-500 text-slate-950 font-black text-[11px]">作成継続中</span>
+          <a href="https://kagikoukan0110-pixel.github.io/denkoh-game/" target="_blank" rel="noopener noreferrer"
+             class="font-bold text-amber-300 hover:text-amber-200 underline underline-offset-4">
+            ［俺の電工］→
+          </a>
+        </div>
+
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold tracking-widest uppercase">
           宇都宮市内｜個人宅専門
         </div>
@@ -71,209 +80,4 @@
 
         <div class="flex flex-col sm:flex-row gap-3 pt-2">
           <a href="https://line.me/ti/p/i-ilMXfrva" target="_blank" rel="noopener noreferrer"
-             class="inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-base px-6 py-4 rounded-xl transition shadow-lg shadow-emerald-500/20">
-            LINEで相談・通話する →
-          </a>
-          <a href="mailto:kagikoukan0110@gmail.com"
-             class="inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 border border-amber-500/40 text-amber-400 font-bold text-base px-6 py-4 rounded-xl transition">
-            メールで無料見積り
-          </a>
-        </div>
-
-        <div class="flex flex-wrap gap-x-5 gap-y-2 text-xs sm:text-sm text-slate-300 pt-2">
-          <span class="flex items-center gap-1.5"><span class="text-amber-400">✓</span> 現地調査・お見積り0円</span>
-          <span class="flex items-center gap-1.5"><span class="text-amber-400">✓</span> LINE通話・写真見積り対応</span>
-          <span class="flex items-center gap-1.5"><span class="text-amber-400">✓</span> 一般電話受付なし（作業集中）</span>
-        </div>
-      </div>
-
-      <!-- キャラクター画像枠（同じフォルダに mascot.jpg を置くと自動表示） -->
-      <div class="md:col-span-5">
-        <div class="bg-slate-900/90 border border-slate-700/80 rounded-2xl p-5 shadow-2xl">
-          <div class="flex items-center justify-between mb-3">
-            <span class="text-[11px] font-bold tracking-widest text-amber-400 uppercase">CHIEF ENGINEER</span>
-            <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-slate-800 text-slate-200 border border-slate-700">
-              電気 × 鍵 ハイブリッド
-            </span>
-          </div>
-          <div class="aspect-square rounded-xl bg-white overflow-hidden flex items-center justify-center border border-slate-700/50">
-            <img src="mascot.jpg" alt="貴電（タカデン）代表イラスト"
-                 class="w-full h-full object-contain"
-                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-            <div class="hidden w-full h-full flex-col items-center justify-center text-slate-500 text-xs text-center p-4 bg-slate-900">
-              <span class="text-amber-400 font-bold mb-1">mascot.jpg</span>
-              <span>同じフォルダに画像を置くと自動表示されます</span>
-            </div>
-          </div>
-          <div class="mt-4 text-center">
-            <p class="font-bold text-white text-base">貴電（タカデン） 代表</p>
-            <p class="text-xs text-slate-400 mt-1">電気工事士 × 鍵師（元鍵屋）</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- サービス内容 -->
-  <section id="services" class="py-16 bg-slate-950">
-    <div class="max-w-5xl mx-auto px-4">
-      <div class="text-center mb-12">
-        <p class="text-amber-400 text-xs font-bold tracking-widest uppercase mb-2">SERVICES</p>
-        <h2 class="text-2xl sm:text-3xl font-black text-white">対応できる工事・修理</h2>
-      </div>
-
-      <div class="grid md:grid-cols-2 gap-6">
-        <!-- 電気工事 -->
-        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4">
-          <div class="flex items-center gap-3">
-            <span class="w-10 h-10 rounded-lg bg-amber-500/15 text-amber-400 flex items-center justify-center text-xl">⚡</span>
-            <h3 class="text-xl font-bold text-white">住宅の電気工事</h3>
-          </div>
-          <ul class="space-y-2.5 text-sm text-slate-300">
-            <li>• 分電盤（ブレーカー）交換・回路点検</li>
-            <li>• ダウンライト・照明器具の増設／LED化</li>
-            <li>• コンセント・スイッチの交換・増設</li>
-            <li>• 専用回路の増設・漏電調査</li>
-          </ul>
-        </div>
-
-        <!-- 鍵・建具 -->
-        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4">
-          <div class="flex items-center gap-3">
-            <span class="w-10 h-10 rounded-lg bg-amber-500/15 text-amber-400 flex items-center justify-center text-xl">🔑</span>
-            <h3 class="text-xl font-bold text-white">鍵交換・建具修理</h3>
-          </div>
-          <ul class="space-y-2.5 text-sm text-slate-300">
-            <li>• 玄関・勝手口の鍵交換（防犯シリンダー等）</li>
-            <li>• 鍵が回りにくい・抜けないトラブル解消</li>
-            <li>• 扉の建て付け調整・ドアクローザー交換</li>
-            <li>• 補助錠の取り付け・防犯強化</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- 分電盤アドバイス -->
-      <div class="mt-8 bg-amber-500/10 border border-amber-500/30 rounded-2xl p-6">
-        <div class="flex items-start gap-3">
-          <span class="text-amber-400 text-xl mt-0.5">⚠️</span>
-          <div class="space-y-2">
-            <h3 class="font-bold text-amber-400 text-base sm:text-lg">
-              分電盤交換・ブレーカーが落ちるときのご注意
-            </h3>
-            <p class="text-sm text-slate-200 leading-relaxed">
-              特定の家電を使ったときにブレーカーが落ちる場合、<strong>契約アンペア数を上げる前に一度「使用状況の確認」</strong>をおすすめしています。
-              エアコン・電子レンジ・炊飯器・洗濯機（乾燥機付き）・給湯器・トイレ空間などは専用回路が理想です。また、ヒーター系やホットカーペットも同じ回路に重なると落ちやすくなるため、負荷バランスを確認してから最適な回路構成をご提案します。
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 料金目安 -->
-  <section id="pricing" class="py-16 bg-slate-900/50 border-y border-slate-800/80">
-    <div class="max-w-5xl mx-auto px-4">
-      <div class="text-center mb-10">
-        <p class="text-amber-400 text-xs font-bold tracking-widest uppercase mb-2">PRICE GUIDE</p>
-        <h2 class="text-2xl sm:text-3xl font-black text-white">料金の目安</h2>
-        <p class="text-xs sm:text-sm text-slate-400 mt-2">
-          基本作業費 22,000円（税込）〜 ＋ 部材費をベースに、事前にお見積りします。
-        </p>
-      </div>
-
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-          <p class="text-xs text-amber-400 font-bold mb-1">分電盤交換</p>
-          <p class="text-xl font-black text-white">55,000円〜</p>
-          <p class="text-xs text-slate-400 mt-2">回路数・本体グレード・専用回路の有無によりお見積り</p>
-        </div>
-        <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-          <p class="text-xs text-amber-400 font-bold mb-1">照明・ダウンライト</p>
-          <p class="text-xl font-black text-white">22,000円〜</p>
-          <p class="text-xs text-slate-400 mt-2">基本作業費＋器具・部材費</p>
-        </div>
-        <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-          <p class="text-xs text-amber-400 font-bold mb-1">鍵交換・調整</p>
-          <p class="text-xl font-black text-white">22,000円〜</p>
-          <p class="text-xs text-slate-400 mt-2">基本作業費＋シリンダー等の部材費</p>
-        </div>
-        <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-          <p class="text-xs text-amber-400 font-bold mb-1">建具・ドア調整</p>
-          <p class="text-xl font-black text-white">22,000円〜</p>
-          <p class="text-xs text-slate-400 mt-2">電気工事と同時ご依頼でセット割対応</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 営業情報・お問い合わせ -->
-  <section id="contact" class="py-16 bg-slate-950">
-    <div class="max-w-3xl mx-auto px-4">
-      <div class="text-center mb-10">
-        <p class="text-amber-400 text-xs font-bold tracking-widest uppercase mb-2">CONTACT &amp; INFO</p>
-        <h2 class="text-2xl sm:text-3xl font-black text-white">お問い合わせ・営業情報</h2>
-        <p class="text-xs sm:text-sm text-slate-400 mt-2">
-          作業中は電話に出られないため、一般電話の受付は行っておりません。LINE（チャット・LINE通話）またはメールでご連絡ください。
-        </p>
-      </div>
-
-      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-6">
-        <div class="grid sm:grid-cols-2 gap-4 text-sm">
-          <div class="border-b border-slate-800 pb-3">
-            <span class="text-xs text-slate-400 block">屋号</span>
-            <span class="font-bold text-white">貴電（タカデン）</span>
-          </div>
-          <div class="border-b border-slate-800 pb-3">
-            <span class="text-xs text-slate-400 block">対応エリア</span>
-            <span class="font-bold text-white">宇都宮市内</span>
-          </div>
-          <div class="border-b border-slate-800 pb-3">
-            <span class="text-xs text-slate-400 block">営業時間</span>
-            <span class="font-bold text-white">8:00 〜 17:00</span>
-          </div>
-          <div class="border-b border-slate-800 pb-3">
-            <span class="text-xs text-slate-400 block">定休日</span>
-            <span class="font-bold text-white">日曜日</span>
-          </div>
-        </div>
-
-        <div class="flex flex-col sm:flex-row gap-3">
-          <a href="https://line.me/ti/p/i-ilMXfrva" target="_blank" rel="noopener noreferrer"
-             class="flex-1 inline-flex items-center justify-center bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black py-4 rounded-xl transition">
-            LINEで相談・通話する
-          </a>
-          <a href="mailto:kagikoukan0110@gmail.com"
-             class="flex-1 inline-flex items-center justify-center bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-4 rounded-xl transition">
-            メールを送る
-          </a>
-        </div>
-
-        <div class="text-center pt-1">
-          <button onclick="navigator.clipboard.writeText('kagikoukan0110@gmail.com'); this.innerText='コピーしました：kagikoukan0110@gmail.com';"
-                  class="text-xs text-slate-400 hover:text-amber-400 underline transition">
-            メールアドレスをコピー（kagikoukan0110@gmail.com）
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- フッター -->
-  <footer class="border-t border-slate-800 py-8 text-center text-xs text-slate-500">
-    <p>&copy; 貴電（Takaden）. All rights reserved.</p>
-  </footer>
-
-  <!-- スマホ下部固定バー -->
-  <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-slate-950/95 backdrop-blur border-t border-slate-800 px-3 py-2.5 flex gap-2.5">
-    <a href="https://line.me/ti/p/i-ilMXfrva" target="_blank" rel="noopener noreferrer"
-       class="flex-1 text-center bg-emerald-500 text-slate-950 font-black text-sm py-3 rounded-xl">
-      LINEで相談・通話
-    </a>
-    <a href="mailto:kagikoukan0110@gmail.com"
-       class="flex-1 text-center bg-amber-500 text-slate-950 font-black text-sm py-3 rounded-xl">
-      メールで相談
-    </a>
-  </div>
-
-</body>
-</html>
+             class="inline-flex items-center justify-center gap-2 bg-emerald-500 hover
